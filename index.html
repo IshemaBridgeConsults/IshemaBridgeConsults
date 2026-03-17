@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ISHEMA BRIDGE CONSULTS – Investment, Business Setup & Consultancy in Rwanda</title>
+<title>ISHEMA BRIDGE CONSULTS | Business Setup, Investment & Consultancy in Rwanda</title>
 <meta name="description" content="ISHEMA BRIDGE CONSULTS is Rwanda's trusted partner for investment facilitation, business setup, construction permits, compliance, proposals, training, and global opportunities.">
 <meta name="keywords" content="Rwanda consultancy, business setup Rwanda, investment Rwanda, construction permits Rwanda, Kigali consultant">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -400,7 +400,7 @@ textarea.form-field{height:120px;resize:vertical;}
   <div class="top-bar">
     <div>
       <span>📞 <span class="gold">+250 786 090 420</span></span>
-      <span>✉ <a href="mailto:kaginafabrice@gmail.com">kaginafabrice@gmail.com</a></span>
+      <span>✉ <a href="/cdn-cgi/l/email-protection#335852545a5d52555251415a505673545e525a5f1d505c5e"><span class="__cf_email__" data-cfemail="375c56505e5956515655455e545277505a565e5b1954585a">[email&#160;protected]</span></a></span>
       <span>📍 Kigali, Rwanda</span>
     </div>
     <div><span>Mon–Fri: 08:00 – 17:00</span></div>
@@ -424,7 +424,7 @@ textarea.form-field{height:120px;resize:vertical;}
       <a href="#contact">Contact</a>
       <a href="#contact" class="btn-cta">Book Consultation</a>
     </div>
-    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
   </nav>
@@ -1147,7 +1147,7 @@ textarea.form-field{height:120px;resize:vertical;}
         <div class="contact-detail-icon">✉</div>
         <div>
           <h4>Email Address</h4>
-          <p><a href="mailto:kaginafabrice@gmail.com">kaginafabrice@gmail.com</a></p>
+          <p><a href="/cdn-cgi/l/email-protection#f29993959b9c93949390809b9197b2959f939b9edc919d9f"><span class="__cf_email__" data-cfemail="5932383e3037383f383b2b303a3c193e34383035773a3634">[email&#160;protected]</span></a></p>
         </div>
       </div>
       <div class="contact-detail">
@@ -1240,7 +1240,7 @@ textarea.form-field{height:120px;resize:vertical;}
         Under his leadership, ISHEMA BRIDGE CONSULTS has served over 500 clients across Rwanda and internationally, earning a strong reputation for professionalism, reliability, and genuine client focus.
       </p>
       <div style="display:flex;gap:14px;flex-wrap:wrap;">
-        <a href="mailto:kaginafabrice@gmail.com" class="btn-primary">✉ Email Fabrice</a>
+        <a href="/cdn-cgi/l/email-protection#a4cfc5c3cdcac5c2c5c6d6cdc7c1e4c3c9c5cdc88ac7cbc9" class="btn-primary">✉ Email Fabrice</a>
         <a href="https://wa.me/250786090420" target="_blank" class="btn-secondary" style="border-color:var(--gold);color:var(--navy);background:rgba(201,168,76,.1);">💬 WhatsApp</a>
       </div>
     </div>
@@ -1351,7 +1351,7 @@ textarea.form-field{height:120px;resize:vertical;}
       <ul>
         <li><a href="#">📍 Kigali, Rwanda</a></li>
         <li><a href="tel:+250786090420">📞 +250 786 090 420</a></li>
-        <li><a href="mailto:kaginafabrice@gmail.com">✉ kaginafabrice@gmail.com</a></li>
+        <li><a href="/cdn-cgi/l/email-protection#046f65636d6a65626566766d6761446369656d682a676b69">✉ <span class="__cf_email__" data-cfemail="a2c9c3c5cbccc3c4c3c0d0cbc1c7e2c5cfc3cbce8cc1cdcf">[email&#160;protected]</span></a></li>
         <li><a href="https://wa.me/250786090420" target="_blank">💬 WhatsApp Available</a></li>
         <li><a href="#">🕐 Mon–Fri: 08:00–17:00</a></li>
       </ul>
@@ -1390,7 +1390,7 @@ textarea.form-field{height:120px;resize:vertical;}
   </div>
 </div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // ===== NAV =====
 function toggleMenu(){
   document.getElementById('mobileMenu').classList.toggle('open');
@@ -1479,7 +1479,7 @@ async function sendMessage(){
       body:JSON.stringify({
         model:'claude-sonnet-4-20250514',
         max_tokens:500,
-        system:`You are the helpful AI assistant for ISHEMA BRIDGE CONSULTS, a professional consultancy company based in Kigali, Rwanda. 
+        system:`You are the helpful AI assistant for ISHEMA BRIDGE CONSULTS, a professional consultancy company based in Kigali, Rwanda.
 
 Company Info:
 - Services: Investment & Business Setup, Construction Permits, Architecture & Design, Tax Compliance & EBM Setup, Proposal & Tender Writing, Training Programs, Travel & Visa Support, Germany Job Placement
@@ -1489,25 +1489,50 @@ Company Info:
 - Location: Kigali, Rwanda
 - Hours: Monday–Friday 08:00–17:00
 
-Be helpful, professional, and concise. Answer questions about Rwanda business registration, construction permits, investment, compliance, Germany jobs, etc. Always encourage users to contact the team via WhatsApp or phone for specific needs. Keep replies under 120 words. Use emojis sparingly.`,
+Be helpful, professional, and concise. Answer questions about Rwanda business registration, construction permits, investment, compliance, Germany jobs, etc. Always encourage users to contact the team via WhatsApp or phone for specific needs. Keep replies under 120 words. Use emojis sparingly for a professional tone.`,
         messages:conversationHistory
       })
     });
     const data=await res.json();
-    typing.remove();
-    const reply=data.content[0].text;
+    removeTyping(typing);
+    const reply=data.content&&data.content[0]&&data.content[0].text?data.content[0].text:'Sorry, I couldn\'t get a response. Please contact us via WhatsApp at +250 786 090 420.';
     appendMsg(reply,'bot');
     conversationHistory.push({role:'assistant',content:reply});
   }catch(e){
-    typing.remove();
-    appendMsg('Sorry, I\'m having trouble connecting. Please contact us directly at +250 786 090 420 or via WhatsApp. 📞','bot');
+    removeTyping(typing);
+    appendMsg('Sorry, something went wrong. Please contact us directly via WhatsApp at +250 786 090 420.','bot');
   }
 }
 
 function sendQuick(btn,text){
   document.getElementById('chatInput').value=text;
-  btn.disabled=true;
   sendMessage();
 }
 
 function appendMsg(text,type){
+  const msgs=document.getElementById('chatMessages');
+  const div=document.createElement('div');
+  div.className='chat-msg '+type;
+  div.innerHTML=text;
+  msgs.appendChild(div);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+
+function showTyping(){
+  const msgs=document.getElementById('chatMessages');
+  const div=document.createElement('div');
+  div.className='chat-msg bot typing-indicator';
+  div.innerHTML='<span></span><span></span><span></span>';
+  div.id='typing-'+Date.now();
+  msgs.appendChild(div);
+  msgs.scrollTop=msgs.scrollHeight;
+  return div.id;
+}
+
+function removeTyping(id){
+  const el=document.getElementById(id);
+  if(el) el.remove();
+}
+</script>
+</body>
+</html>
